@@ -1,0 +1,47 @@
+/*
+ * global.h
+ *
+ *  Created on: Nov 3, 2025
+ *      Author: Admin
+ */
+
+#ifndef INC_GLOBAL_H_
+#define INC_GLOBAL_H_
+
+#include "main.h"
+#include "button.h"
+#include "software_timer.h"
+#include "display.h"
+#include "fsm_manual.h"
+#include "fsm_automatic.h"
+
+extern int status;
+
+//#define TOP_BOT		0
+//#define LEFT_RIGHT	1
+//#define ALL			2
+#define LED_TEST	0
+#define LED_CHANGE	1
+
+#define INIT		3
+
+#define RED_GREEN	30
+#define RED_AMBER	31
+#define GREEN_RED	32
+#define AMBER_RED	33
+
+#define RED			34
+#define AMBER		35
+#define GREEN		36
+
+
+#define AUTO_RED	4
+#define AUTO_AMBER	5
+#define AUTO_GREEN	6
+
+#define RED_MODE	20
+#define AMBER_MODE	21
+#define GREEN_MODE	22
+
+
+#endif /* INC_GLOBAL_H_ */

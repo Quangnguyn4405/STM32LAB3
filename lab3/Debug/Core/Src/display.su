@@ -1,0 +1,6 @@
+display.c:75:6:clearAllLEDs	8	static
+display.c:79:6:setLEDs	16	static
+display.c:99:6:blinkLEDs	16	static
+display.c:113:6:clearENs	8	static
+display.c:117:6:clear7SEG	8	static
+display.c:124:6:update_SevenSEGbuffer	16	static
