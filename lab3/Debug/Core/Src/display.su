@@ -1,0 +1,13 @@
+display.c:10:6:clearAllLEDs	8	static
+display.c:14:6:setLEDs	16	static
+display.c:34:6:blinkLEDs	16	static
+display.c:48:6:display7SEG	16	static
+display.c:128:6:update7SEG	16	static
+display.c:155:6:clearENs	8	static
+display.c:159:6:clear7SEG	8	static
+display.c:166:6:clear7SEG_1	8	static
+display.c:171:6:clear7SEG_2	8	static
+display.c:176:6:turnAll7SEG	8	static
+display.c:183:6:turnAll7SEG_1	8	static
+display.c:188:6:turnAll7SEG_2	8	static
+display.c:193:6:update_SevenSEGbuffer	16	static
